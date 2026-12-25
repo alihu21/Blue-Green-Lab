@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: rollout-bluegreen-active
-  namespace: bluegreeen-lab
+  namespace: bluegreen-lab
 spec:
   type: NodePort
   ports:
@@ -16,7 +16,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: rollout-bluegreen-preview
-  namespace: bluegreeen-lab
+  namespace: bluegreen-lab
 spec:
   type: NodePort
   ports:
